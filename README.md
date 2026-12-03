@@ -833,6 +833,8 @@ Together, these models provide the foundation for simulation, planning, and embo
 
 - [**world-models.io**](https://world-models.io/) — A structured knowledge hub for AI world models, with model profiles, research syntheses, comparisons, benchmarks, and a practical taxonomy spanning video, 3D/4D, occupancy, LiDAR, robotics, and autonomous driving. [Leaderboard](https://world-models.io/en/leaderboard/)
 
+- [**Awesome Embodied AI**](https://github.com/fendouai/awesome-embodied-ai) — A robotics resource index with world-model references, simulation tools, robot-learning datasets, and benchmarks.
+
 ### Tutorials
 
 
