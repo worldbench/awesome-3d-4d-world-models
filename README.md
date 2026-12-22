@@ -803,7 +803,7 @@ Together, these models provide the foundation for simulation, planning, and embo
 | Model | Paper | Venue | Website | GitHub | 
 |:-:|:-|:-:|:-:|:-:|
 ||
-| `Psi-0.6` | [![arXiv](https://img.shields.io/badge/arXiv-2610.32177-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2610.32177)<br>$Ψ$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model | arXiv 2026 | - | - |
+| `Psi-0.6` | [![arXiv](https://img.shields.io/badge/arXiv-2610.32177-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2610.32177)<br>$Ψ$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model | arXiv 2026 | [![Website](https://img.shields.io/badge/Link-yellow?style=flat-square&logo=gitbook)](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) | [![GitHub](https://img.shields.io/github/stars/neuroailab/psi-0.6)](https://github.com/neuroailab/psi-0.6) |
 | - | [![arXiv](https://img.shields.io/badge/arXiv-2602.07050-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2602.07050)<br>Interpreting Physics in Video World Models | arXiv 2026 | - | - |
 | `Medical World Models` | [![arXiv](https://img.shields.io/badge/arXiv-2606.16721-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2606.16721)<br>Medical world models: representing medical states, modelling clinical dynamics and guiding intervention policies | arXiv 2026 | - | [![GitHub](https://img.shields.io/github/stars/1999kevin/awesome_medical_world_models)](https://github.com/1999kevin/awesome_medical_world_models) |
 | `Cosmos 3` | [![arXiv](https://img.shields.io/badge/arXiv-2606.02800-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2606.02800)<br>Cosmos 3: Omnimodal World Models for Physical AI | arXiv 2026 | - | - |
